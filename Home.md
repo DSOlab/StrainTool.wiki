@@ -9,3 +9,9 @@ Welcome to the StrainTool wiki!
 [4. User Guidelines](https://github.com/DSOlab/StrainTool/wiki/4.-User-Guidelines)
 
 [5. Examples](https://github.com/DSOlab/StrainTool/wiki/5.-Examples)
+
+[Acknowlegments](https://github.com/DSOlab/StrainTool/wiki/Acknowlegments)
+
+[Authors-and-Bug-Reports](https://github.com/DSOlab/StrainTool/wiki/Authors-and-Bug-Reports)
+
+[References](https://github.com/DSOlab/StrainTool/wiki/References)
