@@ -12,3 +12,8 @@
 > Research Director | Institute of Geodynamics | National Observatory of Athens 
 >
 > [aganas@gein.noa.gr](mailto:aganas@gein.noa.gr)
+
+**Prof. Demitris Paradissis**
+> Professor NTUA |  Dionysos Satellite Observatory - NTUA 
+>
+> [dempar@central.ntua.gr](dempar@central.ntua.gr)
